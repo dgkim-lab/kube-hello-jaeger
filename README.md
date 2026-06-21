@@ -9,7 +9,7 @@ cluster with Argo CD, Traefik, Route53, and cert-manager.
 - Argo CD is installed in the `argocd` namespace.
 - Traefik is available as the ingress controller.
 - cert-manager has a working `ClusterIssuer` named `letsencrypt-route53-prod`.
-- DNS for `jaeger.k3s.dgkim.net` points to the k3s Traefik entrypoint.
+- DNS for `jaeger.k3s-test.dgkim.net` points to the k3s Traefik entrypoint.
 - This repo is pushed to `https://github.com/dgkim-lab/kube-hello-jaeger.git`
   before Argo CD syncs it.
 
@@ -42,7 +42,7 @@ kubectl get certificate -n jaeger
 Open Jaeger:
 
 ```text
-https://jaeger.k3s.dgkim.net
+https://jaeger.k3s-test.dgkim.net
 ```
 
 ## Notes
